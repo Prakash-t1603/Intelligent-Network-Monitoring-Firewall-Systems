@@ -1,0 +1,15 @@
+{
+  "domains": {
+    "Google": ["google", "youtube", "gstatic", "ytimg"],
+    "Facebook": ["facebook", "fbcdn", "instagram"],
+    "Netflix": ["netflix", "nflx"],
+    "Discord": ["discord", "discordapp"],
+    "WhatsApp": ["whatsapp"]
+  },
+  "ip_ranges": {
+    "AWS": ["52.", "54."],
+    "Microsoft": ["13.", "40.", "20."],
+    "Meta": ["157.240.", "31.13.", "69.171."],
+    "Cloudflare": ["104.16.", "104.17."]
+  }
+}

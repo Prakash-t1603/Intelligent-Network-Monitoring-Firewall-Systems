@@ -1,0 +1,152 @@
+:root {
+  --bg-color: #000000;
+  --text-main: #00ff00; /* lime */
+  --text-alt: #00ffff; /* cyan */
+  --text-warn: #ffa500; /* orange */
+  --text-error: #ff0000; /* red */
+  --btn-bg: #333333;
+  --btn-hover: #555555;
+  --border-color: #333;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  background-color: var(--bg-color);
+  color: var(--text-main);
+  font-family: 'Consolas', monospace;
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 20px;
+  text-align: center;
+}
+
+h1 {
+  font-size: 2rem;
+  font-weight: bold;
+  color: var(--text-main);
+}
+
+.dashboard-stats {
+  display: flex;
+  justify-content: center;
+  gap: 40px;
+  margin: 20px 0;
+  font-size: 1.2rem;
+}
+
+.dashboard-stats .packets {
+  color: var(--text-alt);
+}
+
+.dashboard-stats .blocked {
+  color: var(--text-error);
+}
+
+.table-container {
+  margin: 20px auto;
+  overflow-y: auto;
+  height: 300px;
+  border: 1px solid var(--border-color);
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+th, td {
+  padding: 8px;
+  text-align: left;
+  border-bottom: 1px solid var(--border-color);
+}
+
+th {
+  color: var(--text-alt);
+  position: sticky;
+  top: 0;
+  background-color: var(--bg-color);
+}
+
+.controls-section {
+  display: flex;
+  justify-content: space-around;
+  margin-top: 20px;
+  flex-wrap: wrap;
+}
+
+.panel {
+  flex: 1;
+  min-width: 300px;
+  padding: 10px;
+  border: 1px solid var(--border-color);
+  margin: 10px;
+}
+
+.panel h3 {
+  color: var(--text-warn);
+  margin-top: 0;
+}
+
+.blocked-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  height: 150px;
+  overflow-y: auto;
+  border: 1px solid var(--border-color);
+  text-align: left;
+}
+
+.blocked-list li {
+  padding: 5px;
+  color: var(--text-error);
+  cursor: pointer;
+}
+
+.blocked-list li:hover, .blocked-list li.selected {
+  background-color: #003300;
+}
+
+input[type="text"] {
+  background-color: var(--bg-color);
+  color: white;
+  border: 1px solid var(--text-alt);
+  padding: 5px;
+  font-family: 'Consolas', monospace;
+}
+
+button {
+  background-color: var(--btn-bg);
+  color: white;
+  border: 1px solid var(--border-color);
+  padding: 5px 15px;
+  cursor: pointer;
+  font-family: 'Consolas', monospace;
+  margin: 5px;
+  font-weight: bold;
+}
+
+button:hover {
+  background-color: var(--btn-hover);
+}
+
+.btn-start { background-color: #006600; }
+.btn-stop { background-color: #990000; }
+.btn-graph { background-color: #000099; }
+.btn-block { background-color: var(--text-warn); color: black; }
+.btn-search { background-color: var(--text-alt); color: black; }
+.btn-unblock { background-color: yellow; color: black; }
+
+.alert-row {
+  background-color: rgba(255, 0, 0, 0.3) !important;
+  color: #ff4444;
+}
+
+.chart-container {
+  margin: 20px 0;
+  height: 200px;
+}
